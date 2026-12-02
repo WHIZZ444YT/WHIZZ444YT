@@ -1,7 +1,7 @@
 # Maintenance guide
 
-1. Recheck the project README, architecture, market registry and Academy catalog before updating public claims.
-2. Edit the profile README and the matching SVG source. Keep each SVG's title, viewBox and text alternative accurate. Use shared colors from the design system.
-3. Apply shared content changes to the animated and static hero variants. Keep the narrow layout independently readable.
-4. Run `python3 scripts/validate-readme.py`. Run it with `--external` when public network access is available.
-5. Open the GitHub-rendered branch README and recheck both color schemes, narrow widths, and reduced motion before merging.
+1. Refresh project claims against the [source index](CONTENT-SOURCES.md). Update the pinned Academy baseline from the source catalog and validate the README count sentence.
+2. Edit the generator for visual changes, then run `python scripts/generate-assets.py`. Both themes and all motion variants regenerate together.
+3. Capture product images in a signed-out public browser at 1280 × 720. Preserve provider states and visible product behavior. Export WebP using a consistent frame and update each URL, capture date, dimensions and SHA-256 in [screenshot-provenance.json](screenshot-provenance.json).
+4. Run `python scripts/validate-readme.py`. Use `--external` to check public navigation or `--catalog path/to/catalog.json` to verify the pinned Academy baseline against a downloaded catalog.
+5. Check the GitHub-rendered README at 320, 375, 390, 768, 1024 and 1440 px with both themes and reduced motion. Review palette, capture provenance, and any redirects before merging.
