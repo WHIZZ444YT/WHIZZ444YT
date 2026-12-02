@@ -1,13 +1,29 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:080F1B,60:0F172A,100:155E75&amp;height=210&amp;section=header&amp;text=WHIZZ444YT&amp;fontSize=72&amp;fontColor=F1F5F9&amp;fontAlignY=36&amp;desc=FINANCIAL%20TECHNOLOGY%20%2F%20FUTURES%20RESEARCH&amp;descSize=22&amp;descAlignY=59" alt="WHIZZ444YT · Financial technology and futures research" width="1200">
+</p>
+
 <h1 align="center">WHIZZ444YT</h1>
 
-<p align="center"><strong>Futures research · Financial data · Software engineering</strong></p>
+<p align="center"><strong>Financial Technology · Futures Research · Market Intelligence · Software Engineering</strong></p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://img.shields.io/badge/Futures%20Research-115E59?style=flat-square">
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2250&amp;pause=2000&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=390&amp;height=34&amp;repeat=false&amp;lines=Study+market+structure;Test+ideas+with+historical+data;Build+tools+for+futures+research">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2250&amp;pause=2000&amp;color=0F766E&amp;center=true&amp;vCenter=true&amp;width=390&amp;height=34&amp;repeat=false&amp;lines=Study+market+structure;Test+ideas+with+historical+data;Build+tools+for+futures+research" alt="Study market structure, test ideas with historical data, and build tools for futures research" width="390" height="34">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://img.shields.io/badge/Building%20Finance%20Intelligence%20OS-0F172A?style=flat-square">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3300&amp;pause=1500&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=400&amp;height=36&amp;repeat=false&amp;lines=Building+Finance+Intelligence+OS;Futures+Research+%2F+ICT+Education;Strategy+Testing+%2F+Risk+Analysis">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3300&amp;pause=1500&amp;color=0F766E&amp;center=true&amp;vCenter=true&amp;width=400&amp;height=36&amp;repeat=false&amp;lines=Building+Finance+Intelligence+OS;Futures+Research+%2F+ICT+Education;Strategy+Testing+%2F+Risk+Analysis" alt="Building Finance Intelligence OS · Futures research, ICT education, strategy testing and risk analysis" width="400">
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://finance-intelligence-os-alpha.vercel.app/"><img src="https://img.shields.io/badge/Live_Workspace-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Open the live workspace"></a>
+  <a href="https://github.com/WHIZZ444YT/WHIZZ444-YT-OS"><img src="https://img.shields.io/badge/Main_Repository-112033?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View the main repository on GitHub"></a>
+</p>
+
+<p align="center">
+  <a href="https://finance-intelligence-os-alpha.vercel.app/academy/">ICT Academy</a> ·
+  <a href="https://finance-intelligence-os-alpha.vercel.app/strategy-lab/">Strategy Lab</a> ·
+  <a href="https://finance-intelligence-os-alpha.vercel.app/docs/">Documentation</a> ·
+  <a href="https://github.com/WHIZZ444YT/WHIZZ444-YT-OS/issues">GitHub Issues</a>
 </p>
 
 <p align="center">I build software for researching exchange-listed futures, from studying market structure to testing strategies on historical data.</p>
