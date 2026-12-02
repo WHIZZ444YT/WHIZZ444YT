@@ -1,15 +1,15 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://capsule-render.vercel.app/api?type=blur&amp;color=0%3A080F1B%2C56%3A0F2940%2C100%3A0E7490&amp;height=230&amp;section=header&amp;text=WHIZZ444YT&amp;fontSize=88&amp;fontColor=F1F5F9&amp;fontAlignY=40&amp;desc=FINANCIAL%20TECHNOLOGY%20%20%20%C2%B7%20%20%20FUTURES%20RESEARCH&amp;descSize=29&amp;descAlignY=66">
-    <img src="https://capsule-render.vercel.app/api?type=blur&amp;color=0%3A080F1B%2C56%3A0F2940%2C100%3A0E7490&amp;height=230&amp;section=header&amp;text=WHIZZ444YT&amp;fontSize=88&amp;fontColor=F1F5F9&amp;fontAlignY=40&amp;desc=FINANCIAL%20TECHNOLOGY%20%20%20%C2%B7%20%20%20FUTURES%20RESEARCH&amp;descSize=29&amp;descAlignY=66&amp;animation=fadeIn" alt="WHIZZ444YT. Financial technology and futures research." width="840">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://capsule-render.vercel.app/api?type=soft&amp;color=0%3A080F1B%2C56%3A0F2940%2C100%3A0E7490&amp;height=190&amp;section=header&amp;text=WHIZZ444YT&amp;fontSize=88&amp;fontColor=F1F5F9&amp;fontAlignY=43&amp;desc=FINANCIAL%20TECHNOLOGY%20%20%20%C2%B7%20%20%20FUTURES%20RESEARCH&amp;descSize=27&amp;descAlignY=73">
+    <img src="https://capsule-render.vercel.app/api?type=soft&amp;color=0%3A080F1B%2C56%3A0F2940%2C100%3A0E7490&amp;height=190&amp;section=header&amp;text=WHIZZ444YT&amp;fontSize=88&amp;fontColor=F1F5F9&amp;fontAlignY=43&amp;desc=FINANCIAL%20TECHNOLOGY%20%20%20%C2%B7%20%20%20FUTURES%20RESEARCH&amp;descSize=27&amp;descAlignY=73&amp;animation=fadeIn" alt="WHIZZ444YT. Financial technology and futures research." width="840">
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://img.shields.io/badge/Markets%20%7C%20Data%20%7C%20Code-112033?style=flat-square">
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=1600&amp;pause=650&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=310&amp;height=31&amp;repeat=false&amp;lines=Market+Structure;Financial+Data;Software+Engineering">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=1600&amp;pause=650&amp;color=0F766E&amp;center=true&amp;vCenter=true&amp;width=310&amp;height=31&amp;repeat=false&amp;lines=Market+Structure;Financial+Data;Software+Engineering" alt="Market structure, financial data, and software engineering" width="310">
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2300&amp;pause=2000&amp;color=67E8F9&amp;center=true&amp;vCenter=true&amp;width=310&amp;height=31&amp;repeat=true&amp;lines=Market+Structure;Financial+Data;Software+Engineering">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=2300&amp;pause=2000&amp;color=0F766E&amp;center=true&amp;vCenter=true&amp;width=310&amp;height=31&amp;repeat=true&amp;lines=Market+Structure;Financial+Data;Software+Engineering" alt="Market structure, financial data, and software engineering" width="310">
   </picture>
 </p>
 
@@ -66,5 +66,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A080F1B%2C56%3A0F2940%2C100%3A0E7490&amp;height=66&amp;section=footer" alt="" width="840">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0%3A080F1B%2C56%3A0F2940%2C100%3A0E7490&amp;height=66&amp;section=footer" alt="Midnight navy and teal wave footer" width="840">
 </p>
