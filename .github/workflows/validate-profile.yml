@@ -12,5 +12,9 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+      - name: Verify generated asset reproducibility
+        run: |
+          python3 scripts/generate-assets.py
+          git diff --exit-code -- assets
       - name: Check README and assets
         run: python3 scripts/validate-readme.py

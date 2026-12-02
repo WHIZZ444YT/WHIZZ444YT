@@ -1,6 +1,8 @@
 """Validate the profile README and referenced SVG assets with the standard library."""
 
 import argparse
+import hashlib
+import json
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
@@ -75,16 +77,17 @@ def check_external(url):
     try:
         request = Request(url, headers={"User-Agent": "WHIZZ444YT-Profile-Link-Check"})
         with urlopen(request, timeout=7) as response:
-            return response.status, url
+            return response.status, url, response.geturl()
     except HTTPError as error:
-        return error.code, url
+        return error.code, url, error.geturl()
     except (URLError, TimeoutError, OSError):
-        return "unverified", url
+        return "unverified", url, url
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--external", action="store_true", help="Also check public HTTPS destinations")
+    parser.add_argument("--catalog", type=Path, help="Check the README against a local authoritative catalog")
     args = parser.parse_args()
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     html = ProfileHTML()
@@ -124,14 +127,61 @@ def main():
             if path.suffix in {".md", ".py", ".yml"} and SENSITIVE.search(path.read_text(encoding="utf-8")):
                 errors.append(f"Token-shaped value in {path.relative_to(ROOT)}")
 
+    docs = ROOT / "docs"
+    for doc in docs.glob("*.md"):
+        for is_image, label, target in MARKDOWN_LINK.findall(doc.read_text(encoding="utf-8")):
+            uri = urlsplit(target)
+            if uri.scheme or uri.netloc:
+                continue
+            path = (doc.parent / unquote(uri.path)).resolve() if uri.path else doc
+            if not path.is_relative_to(ROOT) or not path.is_file() or not label.strip():
+                errors.append(f"{doc.name}: invalid reference {target!r}")
+            elif is_image:
+                local_assets.add(path)
+    baseline = json.loads((docs / "catalog-baseline.json").read_text(encoding="utf-8"))
+    catalog = json.loads(args.catalog.read_text(encoding="utf-8")) if args.catalog else None
+    for key, label in (("modules", "concept modules"), ("concepts", "concepts"),
+                       ("playbooks", "playbooks"), ("practice", "practice modules")):
+        count = baseline["counts"][key]
+        if (catalog is not None and count != len(catalog[key])) or not re.search(rf"\b{count} {label}\b", readme):
+            errors.append(f"Academy catalog count mismatch for {key}")
+
+    for kind in ("dark", "light", "mobile", "mobile-light"):
+        for motion in ("", "-motion"):
+            hero = f"assets/banners/hero-{kind}{motion}.svg"
+            if hero not in html.images:
+                errors.append(f"Missing rendered hero variant: {hero}")
+    if readme.count("prefers-reduced-motion: reduce") != 4:
+        errors.append("Hero needs a reduced-motion source for each layout and theme")
+    unsupported_claim = r"(?:guaranteed returns|verified win rate|live trade signals|risk-free trading)"
+    if re.search(unsupported_claim, readme, re.I):
+        errors.append("Unsupported financial claim")
+
+    manifest = json.loads((docs / "screenshot-provenance.json").read_text(encoding="utf-8"))
+    screenshots = {path.relative_to(ROOT).as_posix() for path in (ROOT / "assets/screenshots").glob("*.webp")}
+    if set(manifest) != screenshots or len(screenshots) != 7:
+        errors.append("The manifest must cover all seven production screenshots")
+    for relative, meta in manifest.items():
+        if relative not in screenshots:
+            continue
+        data = (ROOT / relative).read_bytes()
+        if (len(data) < 16 or data[:4] != b"RIFF" or data[8:12] != b"WEBP"
+                or hashlib.sha256(data).hexdigest() != meta["sha256"]):
+            errors.append(f"Invalid image or checksum: {relative}")
+        route = urlsplit(meta["url"])
+        if (route.scheme != "https" or route.netloc != "finance-intelligence-os-alpha.vercel.app"
+                or meta["url"] not in external or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", meta["captured_date"])):
+            errors.append(f"Missing or invalid screenshot provenance: {relative}")
+
     total = 0
     for path in (ROOT / "assets").rglob("*"):
         if not path.is_file():
             continue
         size = path.stat().st_size
         total += size
-        if not size or size > 125_000:
-            errors.append(f"Asset is empty or exceeds 125 kB: {path.relative_to(ROOT)}")
+        limit = 180_000 if path.suffix == ".webp" else 55_000
+        if not size or size > limit:
+            errors.append(f"Asset is empty or exceeds its {limit:,}-byte budget: {path.relative_to(ROOT)}")
         if path not in local_assets:
             errors.append(f"Unreferenced asset: {path.relative_to(ROOT)}")
         if path.suffix == ".svg":
@@ -144,8 +194,11 @@ def main():
 
     if args.external:
         with ThreadPoolExecutor(max_workers=6) as pool:
-            for status, url in pool.map(check_external, sorted(external)):
-                print(f"{status}: {url}")
+            for status, url, destination in pool.map(check_external, sorted(external)):
+                suffix = f" -> {destination}" if destination != url else ""
+                print(f"{status}: {url}{suffix}")
+                if status != "unverified" and urlsplit(destination).netloc != urlsplit(url).netloc:
+                    errors.append(f"Unexpected external redirect: {url} -> {destination}")
                 if status in {404, 410}:
                     errors.append(f"Destination returned {status}: {url}")
     for error in errors:

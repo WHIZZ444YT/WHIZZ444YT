@@ -1,0 +1,93 @@
+{
+  "assets/screenshots/overview.webp": {
+    "url": "https://finance-intelligence-os-alpha.vercel.app/",
+    "captured_date": "2026-12-02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dimensions": [
+      1236,
+      711
+    ],
+    "sha256": "2c3559a6a478e4eab2efd28a85e1fe1c4fa3b4d090e819fc87b4e4df40774f67"
+  },
+  "assets/screenshots/futures-desk.webp": {
+    "url": "https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/",
+    "captured_date": "2026-12-02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dimensions": [
+      1236,
+      711
+    ],
+    "sha256": "f25f9d219de619fc40425c11a11147eb2a8696c88e70534befac3ef309c47e35"
+  },
+  "assets/screenshots/ict-academy.webp": {
+    "url": "https://finance-intelligence-os-alpha.vercel.app/academy/",
+    "captured_date": "2026-12-02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dimensions": [
+      1236,
+      711
+    ],
+    "sha256": "7616da90661c1edb82f72a4e3bedfc1c086c7bf35d8adff7acc5123fb6ca7e42"
+  },
+  "assets/screenshots/strategy-lab.webp": {
+    "url": "https://finance-intelligence-os-alpha.vercel.app/strategy-lab/",
+    "captured_date": "2026-12-02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dimensions": [
+      1236,
+      711
+    ],
+    "sha256": "75b6aef952f709523291ce8241603790d5048dc34d5c01ad513aa268fc66afd3"
+  },
+  "assets/screenshots/risk-intelligence.webp": {
+    "url": "https://finance-intelligence-os-alpha.vercel.app/risk/",
+    "captured_date": "2026-12-02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dimensions": [
+      1236,
+      711
+    ],
+    "sha256": "bacc8bf19e43f207cf99127294119ec8f2b919fdb2f60d434ea5efa9e0812194"
+  },
+  "assets/screenshots/macro-intelligence.webp": {
+    "url": "https://finance-intelligence-os-alpha.vercel.app/macro/",
+    "captured_date": "2026-12-02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dimensions": [
+      1236,
+      711
+    ],
+    "sha256": "2fe5cf4a1be92e3b780fae76550e464b0e1a2343e9a534e4d20d6daa455ea495"
+  },
+  "assets/screenshots/volume-open-interest.webp": {
+    "url": "https://finance-intelligence-os-alpha.vercel.app/volume-open-interest/",
+    "captured_date": "2026-12-02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dimensions": [
+      1236,
+      711
+    ],
+    "sha256": "719a26b55c0eb3a836fb4f7c9861af104d4aa67ce3f804b85a00e10d7a97ae36"
+  }
+}

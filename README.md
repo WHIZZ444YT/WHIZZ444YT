@@ -1,71 +1,93 @@
-# WHIZZ444YT
-
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/banners/hero-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/banners/hero-mobile-motion.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/banners/hero-mobile.svg">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/banners/hero-mobile-light.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banners/hero-mobile-motion.svg">
+  <source media="(max-width: 600px)" srcset="assets/banners/hero-mobile-light-motion.svg">
   <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/banners/hero-dark.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/banners/hero-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banners/hero-dark-motion.svg">
-  <img src="assets/banners/hero-light-motion.svg" alt="WHIZZ444YT, financial technology and futures market intelligence. Illustrative candlesticks and symbols NQ, ES, GC and CL." width="1200">
+  <img src="assets/banners/hero-light-motion.svg" width="1200" alt="WHIZZ444YT. Financial technology and futures market intelligence. Research. Engineer. Validate. Illustrative candlesticks.">
 </picture>
 
-**Research. Engineer. Validate.** I build software for exchange-listed futures research, combining market structure, ICT education, historical strategy testing, and risk analysis.
+I’m **WHIZZ444YT**. I build financial technology for exchange-listed futures research. My current focus is bringing market structure, source-backed data, reproducible strategy tests, and risk review into one workspace.
 
-**[Live Workspace](https://finance-intelligence-os-alpha.vercel.app/)** · **[Main Repository](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS)**  
+**[Explore Live Workspace ↗](https://finance-intelligence-os-alpha.vercel.app/)** · **[View Source Repository ↗](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS)**  
 [Futures Desk](https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/) · [ICT Academy](https://finance-intelligence-os-alpha.vercel.app/academy/) · [Strategy Lab](https://finance-intelligence-os-alpha.vercel.app/strategy-lab/) · [Documentation](https://finance-intelligence-os-alpha.vercel.app/docs/)
 
 ## Finance Intelligence OS
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banners/project-dark.svg">
-  <img src="assets/banners/project-light.svg" alt="Illustrative Finance Intelligence OS dashboard showing the Futures Desk, macro and positioning, Strategy Lab, and ICT Academy." width="900">
-</picture>
+Finance Intelligence OS brings futures research, ICT education, CSV backtesting, and risk review into a browser workspace. I use it to move from contract and market context to a documented research hypothesis.
 
-A browser-based workspace for researching listed futures, learning ICT concepts, testing ideas on historical CSV data, and reviewing risk before documenting a thesis.
+<a href="https://finance-intelligence-os-alpha.vercel.app/"><img src="assets/screenshots/overview.webp" width="1100" alt="Futures Command Center and priority market navigation. Finance Intelligence OS production capture."></a>
 
-| Explore | Inside the workspace |
-| --- | --- |
-| [Markets & charts](https://finance-intelligence-os-alpha.vercel.app/markets/) | Contract specs and expiry, market profiles, charting, entry models, sessions, and the economic calendar |
-| [Macro & reports](https://finance-intelligence-os-alpha.vercel.app/macro/) | Futures news, publisher reports, energy research, global liquidity, economic releases, COT, and open interest |
-| [Research tools](https://finance-intelligence-os-alpha.vercel.app/strategy-lab/) | Backtesting and chronological evaluation, drawdown, position sizing, and prop-firm rule references |
-| [Data & workspace](https://finance-intelligence-os-alpha.vercel.app/data-health/) | Provenance and freshness checks, source directory, and an optional signed-in journal and watchlists |
+*Production Overview captured on 2 December 2026. Data and provider status reflect that capture.*
 
-Provider freshness, coverage, and display rights vary by dataset. [Project issues](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS/issues)
+<details>
+<summary>Explore six more production screenshots</summary>
 
-## Research areas
+#### Futures Desk
+
+<a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/"><img src="assets/screenshots/futures-desk.webp" width="1100" alt="Futures intelligence, contract families, and research feed status. Finance Intelligence OS production capture."></a>
+
+#### ICT Academy
+
+<a href="https://finance-intelligence-os-alpha.vercel.app/academy/"><img src="assets/screenshots/ict-academy.webp" width="1100" alt="Learning paths, concept modules, and practice. Finance Intelligence OS production capture."></a>
+
+#### Strategy Lab
+
+<a href="https://finance-intelligence-os-alpha.vercel.app/strategy-lab/"><img src="assets/screenshots/strategy-lab.webp" width="1100" alt="CSV-based historical testing and cost inputs. Finance Intelligence OS production capture."></a>
+
+#### Risk Intelligence
+
+<a href="https://finance-intelligence-os-alpha.vercel.app/risk/"><img src="assets/screenshots/risk-intelligence.webp" width="1100" alt="Conditional futures position-sizing inputs. Finance Intelligence OS production capture."></a>
+
+#### Macro Intelligence
+
+<a href="https://finance-intelligence-os-alpha.vercel.app/macro/"><img src="assets/screenshots/macro-intelligence.webp" width="1100" alt="Economic releases, publisher methods, and provider status. Finance Intelligence OS production capture."></a>
+
+#### Volume & Open Interest
+
+<a href="https://finance-intelligence-os-alpha.vercel.app/volume-open-interest/"><img src="assets/screenshots/volume-open-interest.webp" width="1100" alt="CFTC open interest context and exchange-volume status. Finance Intelligence OS production capture."></a>
+
+</details>
+
+## Research focus
+
+**Futures market research** · Contract specifications, sessions, macro releases, and market positioning.  
+**ICT and market structure** · Liquidity, fair value gaps, order blocks, and educational practice.  
+**Financial technology** · Data provenance, reproducible builds, and private research tooling.  
+**Strategy and risk research** · Historical CSV tests, trading costs, drawdowns, and position sizing.
 
 <p align="center">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/contract-specs/"><img src="assets/cards/futures-intelligence.svg" alt="Futures intelligence. Contract specs and expiry." width="350"></a>
-  <a href="https://finance-intelligence-os-alpha.vercel.app/academy/learn/"><img src="assets/cards/ict-research.svg" alt="ICT research. Liquidity and structure." width="350"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/contract-specs/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/futures-intelligence.svg"><img src="assets/cards/futures-intelligence-light.svg" width="365" alt="Contract specifications and expiry"></picture></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/academy/learn/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ict-research.svg"><img src="assets/cards/ict-research-light.svg" width="365" alt="Liquidity and market structure"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/macro/"><img src="assets/cards/macro-intelligence.svg" alt="Macro intelligence. Economic and energy data." width="350"></a>
-  <a href="https://finance-intelligence-os-alpha.vercel.app/research/positioning/"><img src="assets/cards/market-positioning.svg" alt="Market positioning. CFTC and open interest." width="350"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/macro/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/macro-intelligence.svg"><img src="assets/cards/macro-intelligence-light.svg" width="365" alt="Economic releases and energy"></picture></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/research/positioning/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/market-positioning.svg"><img src="assets/cards/market-positioning-light.svg" width="365" alt="CFTC reports and open interest"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/strategy-lab/"><img src="assets/cards/strategy-lab.svg" alt="Strategy research. Backtesting and drawdown." width="350"></a>
-  <a href="https://finance-intelligence-os-alpha.vercel.app/risk/"><img src="assets/cards/risk-intelligence.svg" alt="Risk management. Position size and tick value." width="350"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/strategy-lab/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/strategy-lab.svg"><img src="assets/cards/strategy-lab-light.svg" width="365" alt="Historical tests and drawdown"></picture></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/risk/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/risk-intelligence.svg"><img src="assets/cards/risk-intelligence-light.svg" width="365" alt="Futures sizing and loss limits"></picture></a>
 </p>
 
 <p align="center">
-  <img src="assets/cards/software-engineering.svg" alt="Software engineering. Data and research tooling." width="350">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/academy/"><img src="assets/cards/trading-education.svg" alt="Trading education. Lessons and playbooks." width="350"></a>
+  <a href="https://github.com/WHIZZ444YT/WHIZZ444-YT-OS/blob/main/docs/ARCHITECTURE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/software-engineering.svg"><img src="assets/cards/software-engineering-light.svg" width="365" alt="Build, gateway and private workspace"></picture></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/academy/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/trading-education.svg"><img src="assets/cards/trading-education-light.svg" width="365" alt="Lessons, playbooks and practice"></picture></a>
 </p>
-
-I study liquidity, fair value gaps, order blocks, market structure shifts, premium and discount, SMT divergence, and session windows. Historical testing uses costs and chronological holdouts where applicable. Risk review covers expectancy, drawdown, position sizing, and futures tick values.
 
 ## Futures market coverage
 
 <p align="center">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=nq#daily-brief"><img src="assets/markets/nq.svg" alt="NQ · E-mini Nasdaq-100 futures" width="226"></a>
-  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=es#daily-brief"><img src="assets/markets/es.svg" alt="ES · E-mini S&P 500 futures" width="226"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=nq#daily-brief"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/markets/nq.svg"><img src="assets/markets/nq-light.svg" width="325" alt="NQ · E-mini Nasdaq-100 Futures"></picture></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=es#daily-brief"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/markets/es.svg"><img src="assets/markets/es-light.svg" width="325" alt="ES · E-mini S&P 500 Futures"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=gc#daily-brief"><img src="assets/markets/gc.svg" alt="GC · Gold futures" width="226"></a>
-  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=cl#daily-brief"><img src="assets/markets/cl.svg" alt="CL · WTI Crude Oil futures" width="226"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=gc#daily-brief"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/markets/gc.svg"><img src="assets/markets/gc-light.svg" width="325" alt="GC · Gold Futures"></picture></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=cl#daily-brief"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/markets/cl.svg"><img src="assets/markets/cl-light.svg" width="325" alt="CL · WTI Crude Oil Futures"></picture></a>
 </p>
 
 <details>
@@ -84,49 +106,51 @@ I study liquidity, fair value gaps, order blocks, market structure shifts, premi
 
 ## ICT research and learning
 
-![The ICT learning pathway connects market structure, liquidity and PD arrays, time and entry models, practice, strategy evaluation, and risk management.](assets/diagrams/learning-pathway.svg)
+The Academy catalog includes **10 concept modules, 56 concepts, 10 playbooks, and 6 practice modules**. [Open the Academy](https://finance-intelligence-os-alpha.vercel.app/academy/) · [Seven synthetic chart examples](docs/ICT-CHARTS.md)
 
-The Academy catalog includes **10 concept modules, 56 concepts, 10 playbooks, and 6 practice modules**, with attributed videos, podcasts, and mentor resources. [Open practice modules](https://finance-intelligence-os-alpha.vercel.app/academy/practice/)
+![Synthetic liquidity sweep: a candle wicks below a prior low and closes back above it.](assets/ict/liquidity-sweep.svg)
 
-## Technology stack
+<details>
+<summary>ICT learning pathway</summary>
 
-![Programming and web languages used by the project: Python, JavaScript, TypeScript, SQL, HTML, and CSS.](assets/technology/languages.svg)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/learning-pathway.svg"><img src="assets/diagrams/learning-pathway-light.svg" width="630" alt="From market structure and liquidity through PD arrays, session context, entry models, practice, strategy evaluation and risk."></picture>
 
-| Role | Tools |
-| --- | --- |
-| Build and delivery | Python generates static routes. Git and GitHub host source, and Vercel serves the build. |
-| Browser and charts | HTML, CSS, and JavaScript power the interface, with TradingView widgets and vendored Lightweight Charts. |
-| Data and accounts | Cloudflare Workers and KV serve research snapshots. Supabase Auth, TypeScript Edge Functions, PostgreSQL, and SQL support private records. |
-| Verification | GitHub Actions runs checks using Playwright, Python unittest, and the Node.js test runner. |
-| Documentation and data | Markdown, JSON, CSV, YAML, SVG, and TOML. |
-
-## System architecture
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/system-architecture-dark.svg">
-  <img src="assets/diagrams/system-architecture-light.svg" alt="GitHub source goes through the Python build to Vercel. The browser uses Cloudflare for public research data and Supabase for sign-in and private PostgreSQL workspace records." width="670">
-</picture>
-
-GitHub source feeds a Python build hosted on Vercel. The browser retrieves public research data from the Cloudflare gateway and its provider adapters and snapshots. Supabase Auth establishes sessions, and PostgreSQL owner policies govern private research records.
+</details>
 
 ## Research methodology
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/research-workflow-dark.svg">
-  <img src="assets/diagrams/research-workflow-light.svg" alt="Observe the market, read context, form a hypothesis, test historical data, evaluate risk, and journal the result." width="670">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/research-workflow-dark.svg"><img src="assets/diagrams/research-workflow-light.svg" width="580" alt="Observe, analyze context, form a testable hypothesis, test historical data, evaluate risk, and journal the result."></picture>
 
-Record the sources, assumptions, and trading costs behind each test. Review drawdown and held-out results before recording conclusions in the journal.
+## Technology stack
 
-## Open-source development
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/technology/languages.svg"><img src="assets/technology/languages-light.svg" width="660" alt="Python, JavaScript, TypeScript, SQL, HTML and CSS."></picture>
 
-[Quality workflows](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS/actions) · [Architecture notes](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS/blob/main/docs/ARCHITECTURE.md) · [Repository activity](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS/activity)
+| Role | Technologies |
+| --- | --- |
+| Languages | Python for route generation, JavaScript and TypeScript for app logic, SQL for the database |
+| Frontend | HTML, CSS, and browser-native JavaScript |
+| Data and backend | Supabase Auth, TypeScript Edge Functions, PostgreSQL, and owner-scoped policies |
+| Cloud infrastructure | Vercel static hosting, Cloudflare Workers, and KV |
+| Financial visuals | TradingView widgets and vendored Lightweight Charts |
+| Testing and automation | GitHub Actions, Playwright, Python unittest, and the Node.js test runner |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banners/footer-dark.svg">
-  <img src="assets/banners/footer-light.svg" alt="Built for research. Engineered with precision." width="920">
-</picture>
+## System architecture
 
-<a href="https://github.com/WHIZZ444YT"><img src="assets/branding/monogram.svg" alt="WHIZZ444YT GitHub profile" width="32"></a> **[WHIZZ444YT on GitHub](https://github.com/WHIZZ444YT)** · [Source](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS) · [Workspace](https://finance-intelligence-os-alpha.vercel.app/) · [Docs](https://finance-intelligence-os-alpha.vercel.app/docs/)
+<details>
+<summary>Build and runtime data flow</summary>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/system-architecture-dark.svg"><img src="assets/diagrams/system-architecture-light.svg" width="680" alt="GitHub feeds the Python site build hosted by Vercel. The browser reads public data through Cloudflare and uses Supabase Auth and PostgreSQL for private research."></picture>
+
+The browser uses Cloudflare for public research data and Supabase Auth for access to private PostgreSQL records. The research and learning pages are served from the Python-built static site.
+
+</details>
+
+## Engineering activity
+
+[Project activity](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS/activity) · [Quality workflows](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS/actions) · [Releases](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS/releases) · [Issues](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS/issues)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banners/footer-dark.svg"><img src="assets/banners/footer-light.svg" width="920" alt="Built for research. Engineered with precision."></picture>
+
+<a href="https://github.com/WHIZZ444YT"><img src="assets/branding/monogram.svg" width="32" alt="Open the WHIZZ444YT GitHub profile"></a> [Profile](https://github.com/WHIZZ444YT) · [Source](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS) · [Workspace](https://finance-intelligence-os-alpha.vercel.app/) · [Docs](https://finance-intelligence-os-alpha.vercel.app/docs/)
 
 <sub>Finance Intelligence OS is for research and education. It does not provide brokerage, trade execution, or financial advice.</sub>
