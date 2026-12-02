@@ -35,23 +35,23 @@ Provider freshness, coverage, and display rights vary by dataset. [Project issue
 ## Research areas
 
 <p align="center">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/contract-specs/"><img src="assets/cards/futures-intelligence.svg" alt="Futures intelligence. Contract specs and expiry." width="48%"></a>
-  <a href="https://finance-intelligence-os-alpha.vercel.app/academy/learn/"><img src="assets/cards/ict-research.svg" alt="ICT research. Liquidity and structure." width="48%"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/contract-specs/"><img src="assets/cards/futures-intelligence.svg" alt="Futures intelligence. Contract specs and expiry." width="350"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/academy/learn/"><img src="assets/cards/ict-research.svg" alt="ICT research. Liquidity and structure." width="350"></a>
 </p>
 
 <p align="center">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/macro/"><img src="assets/cards/macro-intelligence.svg" alt="Macro intelligence. Economic and energy data." width="48%"></a>
-  <a href="https://finance-intelligence-os-alpha.vercel.app/research/positioning/"><img src="assets/cards/market-positioning.svg" alt="Market positioning. CFTC and open interest." width="48%"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/macro/"><img src="assets/cards/macro-intelligence.svg" alt="Macro intelligence. Economic and energy data." width="350"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/research/positioning/"><img src="assets/cards/market-positioning.svg" alt="Market positioning. CFTC and open interest." width="350"></a>
 </p>
 
 <p align="center">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/strategy-lab/"><img src="assets/cards/strategy-lab.svg" alt="Strategy research. Backtesting and drawdown." width="48%"></a>
-  <a href="https://finance-intelligence-os-alpha.vercel.app/risk/"><img src="assets/cards/risk-intelligence.svg" alt="Risk management. Position size and tick value." width="48%"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/strategy-lab/"><img src="assets/cards/strategy-lab.svg" alt="Strategy research. Backtesting and drawdown." width="350"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/risk/"><img src="assets/cards/risk-intelligence.svg" alt="Risk management. Position size and tick value." width="350"></a>
 </p>
 
 <p align="center">
-  <img src="assets/cards/software-engineering.svg" alt="Software engineering. Data and research tooling." width="48%">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/academy/"><img src="assets/cards/trading-education.svg" alt="Trading education. Lessons and playbooks." width="48%"></a>
+  <img src="assets/cards/software-engineering.svg" alt="Software engineering. Data and research tooling." width="350">
+  <a href="https://finance-intelligence-os-alpha.vercel.app/academy/"><img src="assets/cards/trading-education.svg" alt="Trading education. Lessons and playbooks." width="350"></a>
 </p>
 
 I study liquidity, fair value gaps, order blocks, market structure shifts, premium and discount, SMT divergence, and session windows. Historical testing uses costs and chronological holdouts where applicable. Risk review covers expectancy, drawdown, position sizing, and futures tick values.
@@ -59,13 +59,13 @@ I study liquidity, fair value gaps, order blocks, market structure shifts, premi
 ## Futures market coverage
 
 <p align="center">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=nq#daily-brief"><img src="assets/markets/nq.svg" alt="NQ · E-mini Nasdaq-100 futures" width="48%"></a>
-  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=es#daily-brief"><img src="assets/markets/es.svg" alt="ES · E-mini S&P 500 futures" width="48%"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=nq#daily-brief"><img src="assets/markets/nq.svg" alt="NQ · E-mini Nasdaq-100 futures" width="226"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=es#daily-brief"><img src="assets/markets/es.svg" alt="ES · E-mini S&P 500 futures" width="226"></a>
 </p>
 
 <p align="center">
-  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=gc#daily-brief"><img src="assets/markets/gc.svg" alt="GC · Gold futures" width="48%"></a>
-  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=cl#daily-brief"><img src="assets/markets/cl.svg" alt="CL · WTI Crude Oil futures" width="48%"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=gc#daily-brief"><img src="assets/markets/gc.svg" alt="GC · Gold futures" width="226"></a>
+  <a href="https://finance-intelligence-os-alpha.vercel.app/futures-intelligence/?market=cl#daily-brief"><img src="assets/markets/cl.svg" alt="CL · WTI Crude Oil futures" width="226"></a>
 </p>
 
 <details>
@@ -127,6 +127,6 @@ Record the sources, assumptions, and trading costs behind each test. Review draw
   <img src="assets/banners/footer-light.svg" alt="Built for research. Engineered with precision." width="920">
 </picture>
 
-<a href="https://github.com/WHIZZ444YT"><img src="assets/branding/monogram.svg" alt="WHIZZ444YT GitHub profile" width="32"></a> **[WHIZZ444YT on GitHub](https://github.com/WHIZZ444YT)**
+<a href="https://github.com/WHIZZ444YT"><img src="assets/branding/monogram.svg" alt="WHIZZ444YT GitHub profile" width="32"></a> **[WHIZZ444YT on GitHub](https://github.com/WHIZZ444YT)** · [Source](https://github.com/WHIZZ444YT/WHIZZ444-YT-OS) · [Workspace](https://finance-intelligence-os-alpha.vercel.app/) · [Docs](https://finance-intelligence-os-alpha.vercel.app/docs/)
 
 <sub>Finance Intelligence OS is for research and education. It does not provide brokerage, trade execution, or financial advice.</sub>
